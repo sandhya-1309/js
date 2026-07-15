@@ -1,6 +1,6 @@
 // primitive
 
-// 7 types : string,  undifine,  null , number,  boolean ,bigint, symbol
+// 7 types : string,  undefine,  null , number,  boolean ,bigint, symbol
 
 const score = 100
 const scorevalue = 10.3
@@ -33,3 +33,30 @@ const myfunction = function(){
     }
 
 console.log(typeof bignumber);
+
+
+
+
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+//  stack (primitive)
+// heap(non-primitive)
+
+let myYoutubename = "sgekngoenmoe"
+
+let anothername = myYoutubename
+anothername = "cjsdkvnw"
+
+console.log(myYoutubename);
+console.log(anothername);
+
+
+let user = {
+    email: "audiansaloi@gmail.com",
+    uip: "13267"
+}
+
+let usertwo = userone
+
+usertwo.email = "giuwquwqndoq"
+console.log(userone.email);
+console.log(usertwo.email)
